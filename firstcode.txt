@@ -1,3 +1,4 @@
 hello world!!hello surat
 take input from user
 add value;
+submmit data to data base.
