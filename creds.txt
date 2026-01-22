@@ -1,2 +1,0 @@
-username=ankit01
-password=ankit16
